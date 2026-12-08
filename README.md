@@ -1,4 +1,4 @@
-# knl-sda-compiled
+# Kisii Newlife SDA Compilation
 Database of all songs by the Kisii Newlife SDA Choirs in multiple languages 
 
 **Disclosure:** The lyrics were prepared on VideoPsalm Church Presentation software (free), exported in its native (.vpc) format, and extracted as (.Json) file for continual development.
