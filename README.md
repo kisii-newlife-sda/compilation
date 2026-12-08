@@ -7,7 +7,7 @@ Database of all songs by the Kisii Newlife SDA Choirs in multiple languages
 # Multilingual lyrics
 
 1.	Youths: https://github.com/kisii-newlife-sda/knl-youth-choir
-2.	Church Choir: https://github.com/kisii-newlife-sda/knl-sda-church-choir
+2.	Choir: https://github.com/kisii-newlife-sda/knl-sda-church-choir
 
 # Mission
 Enhancing Adventist worship in all languages.
